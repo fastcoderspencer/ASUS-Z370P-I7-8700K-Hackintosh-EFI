@@ -1,3 +1,5 @@
+
+
 # ASUS-Z370P-I7-8700K-Hackintosh-EFI
 
 `OpenCore: 0.8.1`
@@ -12,7 +14,7 @@
 
 Motherboard: ASUS Prime Z370-P
 
-CPU: Intel i7-8700 Coffee Lake 8 Gen
+CPU: Intel i7-8700K Coffee Lake 8 Gen
 
 GPU: Intel UHD 630 Supports
 
@@ -25,4 +27,3 @@ AirDrop works fine
 Bluetooth works fine
 
 Audio works fine
-
